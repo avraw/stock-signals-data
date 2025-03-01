@@ -1,0 +1,7 @@
+nsepython==0.0.972
+psycopg2-binary==2.9.9
+python-dotenv==1.0.0
+redis==5.0.1
+pandas==2.1.4
+SQLAlchemy==2.0.25
+pytest==7.4.4
